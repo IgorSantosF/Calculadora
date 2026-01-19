@@ -1,0 +1,354 @@
+#if_elif_else
+
+numero_base = 30 #utilizado apenas para algumas questões.
+
+#1. Leia um número e diga se ele é maior que 10.
+
+"""if numero_base <= 10:
+    print(f"O número {numero_base} não é maior que 10")
+else:
+    print(f"O número {numero_base} é maior que 10!") """
+
+#2. Número positivo ou negativo.
+
+"""if numero_base > 0:
+    print(f"O número {numero_base} é positivo.")
+elif numero_base < 0:
+    print(f"O número {numero_base} é negativo.")
+else:
+    print(f"{numero_base} é um número neutro!")"""
+
+#3. Par ou ímpar.
+
+#PULADA
+
+#4. Maior ou menor de idade.
+
+"""if numero_base < 18:
+    print(f"Se alguém possui {numero_base} anos, não é considerado maior de idade frente à legislação vigente.")
+else:
+    print(f"Se alguém possui {numero_base} anos, já é considerado maior de idade frente à legislação vigente.")"""
+
+#5. Senha correta.
+
+"""senha = numero_base
+senha_digitada = int(input("Digite a sua senha: "))
+
+if senha_digitada == senha:
+    print("A senha digitada está correta, realizando login")
+else:
+    print("Senha incorreta, tente novamente.")"""
+
+#6. Maior entre dois números.
+
+"""primeiro_nº = int(input("Digite o primeiro valor: "))
+segundo_nº = int(input("Digite o segundo valor: "))
+if segundo_no == primeiro_no:
+    int(input("Os dois valores não podem ser iguais, digite um segundo valor:"))
+else:
+    segundo_no
+
+
+if numero_base > primeiro_no and numero_base > segundo_no:
+    print(f"{numero_base} é maior que {primeiro_no} e {segundo_no} respectivamente. Válido para a questão.")
+elif numero_base < primeiro_no and numero_base > segundo_no:
+    print(f"{numero_base} é menor que {primeiro_no} e maior que {segundo_no}. Inválido para a questão.")
+elif numero_base > primeiro_no and numero_base < segundo_no:
+    print(f"{numero_base} é maior que {primeiro_no} e menor que {segundo_no}. Inválido para a questão.") 
+elif numero_base == primeiro_no or numero_base == segundo_no:
+    print(f"Os números digitados não podem ser iguais ao número base {numero_base}")
+else:
+    print(f"{numero_base} é menor que {primeiro_no} e {segundo_no}. Inválido para a questão.")"""
+
+#7. Maior entre três números.
+
+#PULADA
+
+#8. Nota de aluno.
+
+"""nota_aluno = float(input("Digite a nota do aluno:"))
+
+if nota_aluno >= 7:
+    print(f"Sua nota foi {nota_aluno}. Aprovado, parabéns!")
+else:
+    print(f"Sua nota foi {nota_aluno}. Reprovado!")"""
+
+#9. Classificação por idade.
+
+"""faixa_etaria1 = "infantil"
+faixa_etaria2 = "adolescente"
+faixa_etaria3 = "adulto"
+
+class Filme:
+    def __init__(self, nome, classificacao):
+        self.nome = nome
+        self.classificacao = classificacao
+
+nome_filme = Filme("A Maldição da Residência Hill", 18)
+
+
+if nome_filme.classificacao >= 18:
+    print(f"Devido a classificação de idade ser de {nome_filme.classificacao} anos, {nome_filme.nome} trate-se de um filme {faixa_etaria3}.")
+elif nome_filme.classificacao > 14 and nome_filme.classificacao <18:
+    print(f"Devido a classificação de idade ser de {nome_filme.classificacao} anos, {nome_filme.nome} trata-se de um filme {faixa_etaria2}.")
+else:
+    print(f"Devido a classificação de idade ser de {nome_filme.classificacao} anos, {nome_filme.nome} trata-se de um filme {faixa_etaria1}.")"""
+     
+#10. Temperatura.
+
+#PULADA
+
+#11. Turno de estudo.
+
+#PULADA - FLOAT NÃO CONSIDERA ":", O QUE UTILIZAR?
+
+"""nome_aluno = input("Digite o nome do aluno:")
+horario_aula = float(input("Digite o horário da primeira aula (UTILIZE , AO INVÉS DE :): "))
+
+if horario_aula >= 7 and horario_aula <= 11:
+    print(f"Turno de estudo do aluno {nome_aluno}: MANHÃ")
+
+elif horario_aula > 13 and horario_aula < 17:
+    print(f"Turno de estudo do aluno {nome_aluno}: TARDE")
+
+elif horario_aula > 18 and horario_aula < 22:
+    print(f"Turno de estudo do aluno {nome_aluno}: NOITE")
+
+else:
+    print("Não corresponde a um horário de aula, tente algum dentro da grade de horários.")]"""
+
+
+#12. Velocidade.
+
+"""limite_velocidade = numero_base
+
+velocidade_captada = int(input("Digite a velocidade captada pelo radar:"))
+
+if velocidade_captada <= limite_velocidade:
+    print(f"Dentro do limite permitido de {limite_velocidade}KM.")
+else:
+    print(f"Velocidade acima do permitido de {limite_velocidade}KM.")"""
+
+#13. Número entre 1 e 100.
+
+"""minimo = 1
+maximo = 100
+
+if numero_base >= minimo and numero_base <= maximo:
+    print("Ok!")
+else:
+    print("Tente outro número base.")"""
+
+#14. Iguais ou diferentes.
+
+"""valor1 = int(input("Digite o primeiro número: "))
+valor2 = int(input("Digite o segundo valor: "))
+
+if valor1 != valor2:
+    print(f"{valor1} é diferente de {valor2}.")
+else:
+    print("Valores iguais!")"""
+
+#15. Vogal ou consoante.
+
+"""consoantes = "B", "C", "D", "F", "G", "H", "J", "K", "L", "M", "N", "P", "Q", "R", "S", "T", "V", "W", "X", "Y"
+vogais = "A", "E", "I", "O", "U"
+
+escolha_letra = input("Digite apenas UMA letra aleatória: ")
+
+if escolha_letra in consoantes:
+    print(f"{escolha_letra} é uma CONSOANTE!")
+elif escolha_letra in vogais:
+    print(f"{escolha_letra} é uma VOGAL!")
+else:
+    print("Opção inválida!")"""
+
+#16. Menor de dois números.
+
+"""valor1 = int(input("Digite um valor inteiro: "))
+valor2 = int(input("Digite outro valor inteiro: "))
+
+if valor1 < valor2:
+    print(f"{valor1} é menor.")
+elif valor1 > valor2:
+    print(f"{valor2} é menor.")"""
+
+#17. Tipo de triângulo.
+
+
+"""while True:
+
+    lado1 = int(input("Digite o grau do primeiro lado: "))
+    lado2 = int(input("Digite o grau do segundo lado: "))
+    lado3 = int(input("Digite o grau do terceiro lado: "))
+
+    if lado1 + lado2 + lado3 != 180:
+        print("Soma dos Ângulos interns não definem um triângulo. Digite novamente: ")
+        continue
+
+
+    if lado1 == lado2 and lado2 == lado3 and lado3 == lado1:
+        print("Triângulo Equilátero.")
+    elif lado1 != lado2 and lado2 != lado3 and lado3 != lado1:
+        print("Triângulo Escaleno.")
+    elif lado1 == lado2 != lado3 or lado2 == lado3 != lado1 or lado3 == lado1 != lado2:
+        print("Triângulo Isósceles")
+    break"""
+
+#18. Operação matemática.
+
+"""while True:
+
+    valor1 = int(input("Digite o primeiro valor: "))
+    operador = (input("Digite o sinal de operação: ""+"" para soma / ""-"" para subtração/ ""*"" para multiplicação / ""/"" para divisão:  "))
+    valor2 = int(input("Digite o segundo valor: "))
+
+    if operador != "+" or operador != "-" or operador != "*" or operador != "/":
+        print("Operação não identificada. Favor digitar um sinal de operação válido: ")
+
+
+        if operador == "+":
+            print(f"Operador de SOMA. Resultado da operação: ", valor1 + valor2)
+        elif operador == "-":
+            print(f"Operador de SUBTRAÇÃO. Resultado da operação: ", valor1 - valor2)
+        elif operador == "*":
+            print(f"Operador de MULTIPLICAÇÃO. Resultado da operação: ", valor1 * valor2)
+        elif operador == "/":
+            print(f"Operador de DIVISÃO. Resultado da operação: ", valor1 / valor2)
+        break"""
+
+#POR QUE ESTÁ ME DANDO DOIS RESULTADOS?
+
+#19. Ano bissexto.
+
+"""for ano_bissexto in range(2024, 2100):
+    if(ano_bissexto % 4 ==0 and ano_bissexto % 100 != 0 ): #regras do ano bissexto 
+        print(ano_bissexto)"""
+
+#20. Múltiplo de 3 e 5.
+
+"""for multiplos_3 in range(0, 100):
+    if(multiplos_3 % 3 == 0):
+        print(multiplos_3)
+
+for multiplos_5 in range (0, 100):
+    if(multiplos_5 % 5 ==0):
+        print(multiplos_5)"""
+
+#21. Preço com desconto.
+
+"""total_compra = float(input("Valor Total da compra: "))
+
+desconto_1 = 0.10
+desconto_2 = 0.15
+desconto_3 = 0.20
+
+if total_compra > 100.00 and total_compra < 180:
+    print(f"Desconto concedido:", total_compra * desconto_1)
+    print("Total a pagar:", total_compra - (total_compra * desconto_1))
+elif total_compra > 180 and total_compra < 260:
+    print(f"Desconto concedido:", total_compra * desconto_2)
+    print("Total a pagar:", total_compra - (total_compra * desconto_2))
+elif total_compra > 260:
+    print(f"Desconto concedido:", total_compra * desconto_3)
+    print("Total a pagar:", total_compra - (total_compra * desconto_3))
+else:
+    print("Total a pagar: R$", total_compra)"""
+
+#22. Faixa salarial.
+
+#PULADA
+
+#23. Pode dirigir.
+
+"""idade_minima = 18
+idade_candidato = int(input("Digite sua idade: "))
+
+if idade_candidato < idade_minima:
+    print("Inapto para prosseguir com o processo.")
+else:
+    print("Seguir com a matrícula.")"""
+
+#24. Média de duas notas.
+
+"""nota_1 = float(input("Digite a primeira nota: "))
+note_2 = float(input("Digite a segunda nota: "))
+
+media_minima = 6.0
+
+if (nota_1 + note_2) /2 < media_minima:
+    print("Aluno REPROVADO!")
+else:
+    print("Parabéns, aluno APROVADO!")"""
+
+#25. Saudações por hora.
+
+"""from datetime import datetime
+
+hora_atual = datetime.now().hour #pesquisagoogle
+
+if hora_atual < 12:
+    print(" Olá, bom dia. São", hora_atual, "horas") 
+elif hora_atual < 18:
+    print(" Olá, boa tarde. São", hora_atual, "horas")
+else:
+    print("Boa noite, são", hora_atual, "horas")"""
+
+#26. Direito ao voto.
+
+"""idade_eleitor = int(input("Digite a sua idade: "))
+
+if idade_eleitor > 15 or idade_eleitor > 69:
+    print("Voto optativo.")
+elif idade_eleitor > 17:
+    print("Voto obrigatório")
+else:
+    print("Voto não permitido.")"""
+
+#27. Divisível por 2 e 3.
+
+"""for divisiveis_2 in range(1,100):
+    if(divisiveis_2 % 2 == 0 ):
+        print(divisiveis_2)
+
+for divisiveis_3 in range(1,100):
+    if(divisiveis_3 % 3 == 0 ):
+        print(divisiveis_3)"""
+
+#28. IMC.
+
+"""peso = float(input("Digite o peso: "))
+altura = float(input("Digite a altura: "))
+
+imc = peso / (altura * 2) #pesquisagoogle
+
+if imc < 18:
+    print("Abaixo do peso.")
+elif imc < 25:
+    print("Peso certo.")
+elif imc < 30:
+    print("Sobrepeso.")
+else:
+    print("Obesidade.")"""
+
+#29. Número primo.
+
+#PULADA
+
+#30. Nome e nota
+
+"""nome_aluno = input("Digite o nome do Aluno")
+
+portugues =input("Digite sua nota em PORTUGUÊS: ")
+matematica = input("Digite sua nota em MATEMÁTICA: ")
+geografia = input("Digite sua nota em GEOGRAFIA: ")
+historia = input("Digite sua nota em HISTORIA: ")
+
+media = (portugues + matematica + geografia + historia) / 4
+
+if media < 6:
+    print(f" Olá {nome_aluno}, sua média foi {media} e você foi reprovado.")
+else:
+    print(f"Olá {nome_aluno}, sua média foi {media} e você foi aprovado. Parabéns.")"""
+
+#QUESTÕES EM ABERTO: 3/7/10/18/22/29
